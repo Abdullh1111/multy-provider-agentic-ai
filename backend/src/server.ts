@@ -29,6 +29,7 @@ app.post("/ask", async (req, res) => {
 
     return res.status(200).json(out);
   } catch (err: any) {
+    console.log(err);
     return res.status(500).json({
       error: "Failed to answer",
     });

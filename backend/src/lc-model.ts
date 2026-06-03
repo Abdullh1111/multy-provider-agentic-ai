@@ -30,7 +30,8 @@ export function createChatModel(): { provider: Provider; model: any } {
       provider: "gemini",
       model: new ChatGoogleGenerativeAI({
         ...base,
-        model: "gemini-2.0-flash-lite",
+        model: "gemini-2.5-flash",
+        maxRetries: 0,
       }),
     };
   }
@@ -49,7 +50,7 @@ export function createChatModel(): { provider: Provider; model: any } {
     provider: "gemini",
     model: new ChatGoogleGenerativeAI({
       ...base,
-      model: "gemini-2.0-flash-lite",
+      model: "gemini-2.5-flash",
     }),
   };
 }

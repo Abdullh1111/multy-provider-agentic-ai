@@ -8,9 +8,8 @@ export async function askStructured(query: string): Promise<AskResult> {
 
   const system = "You are a concise assistant. Return only the requested JSON.";
   const user =
-    `Summarize for a beginner:\n` +
     `"${query}"\n` +
-    `Return fields: summary (short paragraph), confidence (0..1)`;
+    `Return fields: Response, confidence (0..1)`;
 
   const structured = model.withStructuredOutput(AskResultSchema);
 
